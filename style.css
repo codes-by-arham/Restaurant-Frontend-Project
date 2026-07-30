@@ -1,0 +1,176 @@
+@import url("https://fonts.googleapis.com/css2?family=Edu+VIC+WA+NT+Hand:wght@400..700&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+main {
+  min-height: 100%;
+  min-width: 100%;
+  background-color: #1d1616;
+  color: white;
+  padding: 25px 60px;
+  cursor: default;
+}
+
+/* NAVIGATION SECTION  */
+
+nav {
+  width: 100%;
+  height: 60px;
+  padding: 0 30px;
+  border-radius: 20px;
+  border: 2px solid #eeeeee;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.navfirstdiv {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-family: "Edu VIC WA NT Hand", cursive;
+  font-weight: 400;
+}
+.navfirstdiv:hover {
+  cursor: default;
+}
+.navfirstdiv i {
+  font-size: 25px;
+}
+.navfirstdiv h1 {
+  font-size: 25px;
+}
+.navseconddiv {
+  width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 5px;
+  font-family: "Edu VIC WA NT Hand", cursive;
+  font-weight: 400;
+}
+.navseconddiv a {
+  text-decoration: none;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* HERO SECTION */
+.herosection {
+  margin-top: 15px;
+  height: 600px;
+  width: 100%;
+  background-image: url("./image.jpg");
+  border-radius: 20px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.herosection h2 {
+  font-size: 50px;
+  color: white;
+  font-weight: 800;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.herosection h2 span {
+  font-family: "Edu VIC WA NT Hand", cursive;
+  text-decoration: underline;
+}
+
+/* PARENT SECTION  */
+.parent {
+  margin-top: 15px;
+  height: 600px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+}
+
+.parentsfirstdiv {
+  height: 100%;
+  width: 30%;
+  border-radius: 20px;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)),
+    url("./image\ 3.jpg");
+  background-position: center;
+  background-size: cover;
+  padding-top: 20px;
+  padding-left: 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: start;
+  gap: 20px;
+}
+.parentsfirstdiv h2 {
+  font-size: 40px;
+  text-decoration: underline;
+}
+.parentsfirstdiv li {
+  font-size: 30px;
+  font-weight: 500;
+  margin: 20px 0;
+  color: #eeeeee;
+}
+.parentsseconddiv {
+  height: 100%;
+  width: 69%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px 0;
+}
+
+.parentsseconddiv .minidiv1 {
+  height: 49%;
+  width: 100%;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)),
+    url("./image\ 2.jpg");
+  background-position: center;
+  background-size: cover;
+  border-radius: 15px;
+  position: relative;
+}
+
+.parentsseconddiv .minidiv1 a {
+  font-size: 30px;
+  position: absolute;
+  bottom: 10px;
+  right: 20px;
+  color: white;
+  text-decoration: none;
+}
+
+.parentsseconddiv .minidiv2 {
+  height: 49%;
+  width: 100%;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url("./image4.jpg");
+  background-position: center;
+  background-size: cover;
+  border-radius: 15px;
+  position: relative;
+}
+
+.parentsseconddiv .minidiv2 a {
+  font-size: 30px;
+  position: absolute;
+  top: 10px;
+  left: 20px;
+  color: white;
+  text-decoration: none;
+}
